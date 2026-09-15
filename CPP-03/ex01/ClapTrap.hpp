@@ -1,4 +1,3 @@
-#pragma once
 #ifndef CLAPTRAP_HPP
 #define CLAPTRAP_HPP
 
@@ -16,16 +15,7 @@ public:
 	void takeDamage(unsigned int amount);
 	void beRepaired(unsigned int amount);
 
-	std::string getName() const;
-	int getHitPoints() const;
-	int getEnergyPoints() const;
-	int getAttackDamage() const;
-	void setName(std::string &name);
-	void setHitPoints(int value);
-	void setEnergyPoints(int value);
-	void setAttackDamage(int value);
-
-private:
+protected:
 	std::string	name;
 	int	hitPoints;
 	int	energyPoints;

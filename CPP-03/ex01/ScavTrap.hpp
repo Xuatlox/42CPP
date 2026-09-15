@@ -1,4 +1,3 @@
-#pragma once
 #ifndef SCAVTRAP_HPP
 #define SCAVTRAP_HPP
 
@@ -13,6 +12,7 @@ public:
 	~ScavTrap();
 
 	void guardGate();
+	void attack(const std::string& target);
 };
 
 #endif
