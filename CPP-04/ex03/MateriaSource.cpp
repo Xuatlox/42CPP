@@ -76,7 +76,7 @@ AMateria* MateriaSource::createMateria(std::string const &type)
 	int	i = 0;
 	while (i < 4)
 	{
-		if (_storage[i]->getType() == type)
+		if (_storage[i] && _storage[i]->getType() == type)
 			return _storage[i]->clone();
 		++i;
 	}

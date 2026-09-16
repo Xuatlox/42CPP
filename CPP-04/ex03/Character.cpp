@@ -92,7 +92,10 @@ void Character::unequip(int idx)
 		return ;
 	}
 	if (!_inventory[idx])
-		std::cout << _name << " has no materia equipped in this slot" << std::endl;
+	{
+		std::cout << _name << " already has no materia equipped in this slot" << std::endl;
+		return ;
+	}
 	_inventory[idx] = NULL;
 	std::cout << _name << " has unequipped its materia at index" << idx << std::endl;
 }
@@ -102,6 +105,11 @@ void Character::use(int idx, ICharacter &target)
 	if (0 > idx || idx >= 4)
 	{
 		std::cout << "Index out of range for use()" << std::endl;
+		return ;
+	}
+	if (!_inventory[idx])
+	{
+		std::cout << "Nothing inside this inventory slot" << std::endl;
 		return ;
 	}
 	_inventory[idx]->use(target);
