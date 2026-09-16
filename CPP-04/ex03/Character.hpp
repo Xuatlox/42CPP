@@ -1,4 +1,3 @@
-#pragma once
 #ifndef CHARACTER_HPP
 #define CHARACTER_HPP
 
@@ -19,7 +18,6 @@ class Character : public ICharacter
 		void use(int idx, ICharacter& target);
 	protected:
 		std::string		_name;
-		const int		_inventorySize;
 		AMateria		*_inventory[4];
 };
 

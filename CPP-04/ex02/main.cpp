@@ -3,7 +3,7 @@
 
 int main()
 {
-	//Animal animal;
+	// Animal test;
 	Animal *dog = new Dog();
 	Animal *cat = new Cat();
 

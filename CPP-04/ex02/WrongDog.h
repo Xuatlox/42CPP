@@ -1,4 +1,3 @@
-#pragma once
 #ifndef WRONGDOG_H
 #define WRONGDOG_H
 

@@ -1,4 +1,3 @@
-#pragma once
 #ifndef ANIMAL_H
 #define ANIMAL_H
 
@@ -15,7 +14,7 @@ class Animal
 		virtual void	makeSound() const = 0;
 		std::string		getType() const;
 	protected:
-		std::string	type;
+		std::string		type;
 };
 
 #endif

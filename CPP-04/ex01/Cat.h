@@ -1,4 +1,3 @@
-#pragma once
 #ifndef CAT_H
 #define CAT_H
 
@@ -7,15 +6,15 @@
 
 class Cat : public Animal
 {
-public:
-	Cat();
-	Cat(const Cat &other);
-	Cat &operator=(const Cat &other);
-	~Cat();
+	public:
+		Cat();
+		Cat(const Cat &other);
+		Cat &operator=(const Cat &other);
+		~Cat();
 
-	void makeSound() const;
-private:
-	Brain *_brain;
+		void makeSound() const;
+	private:
+		Brain *brain;
 };
 
 #endif

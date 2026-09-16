@@ -1,22 +1,16 @@
 #include "MateriaSource.hpp"
 #include <iostream>
 
-MateriaSource::MateriaSource() : _storageSize(4)
+MateriaSource::MateriaSource() : _storage()
 {
 	std::cout << "MateriaSource default constructor called" << std::endl;
-	int	i = 0;
-	while (i < _storageSize)
-	{
-		_storage[i] = NULL;
-		++i;
-	}
 }
 
-MateriaSource::MateriaSource(MateriaSource const &other) : _storageSize(other._storageSize)
+MateriaSource::MateriaSource(MateriaSource const &other)
 {
 	std::cout << "MateriaSource copy constructor called" << std::endl;
 	int	i = 0;
-	while (i < _storageSize && i < other._storageSize)
+	while (i < 4)
 	{
 		if (other._storage[i])
 			_storage[i] = other._storage[i]->clone();
@@ -32,16 +26,18 @@ MateriaSource& MateriaSource::operator=(MateriaSource const &other)
 	if (this != &other)
 	{
 		int	i = 0;
-		while (i < _storageSize)
+		while (i < 4)
 		{
 			if (_storage[i])
 				delete _storage[i];
 			_storage[i] = NULL;
 			++i;
 		}
-		while (i < _storageSize && i < other._storageSize && other._storage[i])
+		i = 0;
+		while (i < 4)
 		{
-			_storage[i] = other._storage[i]->clone();
+			if (other._storage[i])
+				_storage[i] = other._storage[i]->clone();
 			++i;
 		}
 	}
@@ -52,7 +48,7 @@ MateriaSource::~MateriaSource()
 {
 	std::cout << "MateriaSource destructor called" << std::endl;
 	int	i = 0;
-	while (i < _storageSize)
+	while (i < 4)
 	{
 		if (_storage[i])
 			delete _storage[i];
@@ -62,6 +58,11 @@ MateriaSource::~MateriaSource()
 
 void MateriaSource::learnMateria(AMateria *other)
 {
+	if (!other)
+	{
+		std::cout << "Invalid materia for learnMateria()" << std::endl;
+		return ;
+	}
 	std::cout << "MateriaSource has learned a new materia of type " << other->getType() << std::endl;
 	int	i = 0;
 	while (_storage[i])
@@ -73,7 +74,7 @@ AMateria* MateriaSource::createMateria(std::string const &type)
 {
 	std::cout << "MateriaSource tried to create a new materia of type " << type << std::endl;
 	int	i = 0;
-	while (i < _storageSize)
+	while (i < 4)
 	{
 		if (_storage[i]->getType() == type)
 			return _storage[i]->clone();

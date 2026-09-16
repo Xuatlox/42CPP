@@ -4,7 +4,7 @@
 WrongCat::WrongCat()
 {
 	std::cout << "WrongCat constructor called" << std::endl;
-	this->type = "WrongCat";
+	type = "WrongCat";
 }
 
 WrongCat::~WrongCat()
@@ -12,21 +12,21 @@ WrongCat::~WrongCat()
 	std::cout << "WrongCat destructor called" << std::endl;
 }
 
-WrongCat::WrongCat(const WrongCat& other) : WrongAnimal(other)
+WrongCat::WrongCat(const WrongCat &other) : WrongAnimal(other)
 {
-	this->type = other.type;
+	type = other.type;
 	std::cout << "WrongCat copy constructor called" << std::endl;
 }
 
-WrongCat& WrongCat::operator=(const WrongCat& other)
+WrongCat &WrongCat::operator=(const WrongCat &other)
 {
 	std::cout << "WrongCat assignment operator called" << std::endl;
 	if (this != &other)
-		this->type = other.type;
+		type = other.type;
 	return *this;
 }
 
 void WrongCat::makeSound() const
 {
-	std::cout << "'Meow meow meow'" << std::endl;
+	std::cout << "'Meow'" << std::endl;
 }

@@ -1,4 +1,3 @@
-#pragma once
 #ifndef MATERIASOURCE_HPP
 #define MATERIASOURCE_HPP
 
@@ -17,7 +16,6 @@ class MateriaSource : public IMateriaSource
 		AMateria*	createMateria(std::string const &type);
 	protected:
 		AMateria*	_storage[4];
-		int			_storageSize;
 };
 
 #endif

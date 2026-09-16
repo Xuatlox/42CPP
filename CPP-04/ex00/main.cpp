@@ -13,13 +13,13 @@ int main()
 	const WrongAnimal* wrongDog = new WrongDog();
 	const WrongAnimal* wrongCat = new WrongCat();
 
-	std::cout << dog->getType() << " " << std::endl;
-	std::cout << cat->getType() << " " << std::endl;
-	std::cout << meta->getType() << " " << std::endl;
-	std::cout << wrongCat->getType() << " " << std::endl;
-	std::cout << wrongDog->getType() << " " << std::endl;
-	std::cout << wrongMeta->getType() << " " << std::endl;
-	cat->makeSound(); //will output the cat sound!
+	std::cout << dog->getType() << std::endl;
+	std::cout << cat->getType() << std::endl;
+	std::cout << meta->getType() << std::endl;
+	std::cout << wrongCat->getType() << std::endl;
+	std::cout << wrongDog->getType() << std::endl;
+	std::cout << wrongMeta->getType() << std::endl;
+	cat->makeSound();
 	dog->makeSound();
 	meta->makeSound();
 	wrongCat->makeSound();

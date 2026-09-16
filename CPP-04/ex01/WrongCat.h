@@ -1,4 +1,3 @@
-#pragma once
 #ifndef WRONGCAT_H
 #define WRONGCAT_H
 

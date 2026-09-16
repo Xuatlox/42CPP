@@ -1,4 +1,3 @@
-#pragma once
 #ifndef WRONGANIMAL_H
 #define WRONGANIMAL_H
 
@@ -10,7 +9,7 @@ public:
 	WrongAnimal();
 	WrongAnimal(const WrongAnimal &other);
 	WrongAnimal &operator=(const WrongAnimal &other);
-	virtual ~WrongAnimal();
+	virtual	~WrongAnimal();
 
 	void			makeSound() const;
 	std::string		getType() const;

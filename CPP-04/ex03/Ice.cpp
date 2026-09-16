@@ -23,7 +23,7 @@ Ice &Ice::operator=(Ice const &other) {
 }
 
 AMateria *Ice::clone() const {
-	std::cout << "Ice clone called" << std::endl;
+	std::cout << "Ice clone() called" << std::endl;
 	return new Ice(*this);
 }
 

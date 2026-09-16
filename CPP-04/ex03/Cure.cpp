@@ -23,7 +23,7 @@ Cure &Cure::operator=(Cure const &other) {
 }
 
 AMateria *Cure::clone() const {
-	std::cout << "Cure clone called" << std::endl;
+	std::cout << "Cure clone() called" << std::endl;
 	return new Cure(*this);
 }
 
