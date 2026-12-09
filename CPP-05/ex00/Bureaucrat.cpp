@@ -1,7 +1,5 @@
 #include "Bureaucrat.hpp"
-
 #include <iostream>
-#include <ostream>
 
 Bureaucrat::Bureaucrat() :
 _name("Bob"), grade(75) {}
