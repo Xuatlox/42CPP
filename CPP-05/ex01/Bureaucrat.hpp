@@ -20,7 +20,7 @@ public:
 	int	getGrade() const;
 	void	increaseGrade();
 	void	decreaseGrade();
-	void	signForm(Form &f);
+	void	signForm(Form &f) const;
 
 private:
 	const std::string	_name;
