@@ -3,6 +3,9 @@
 
 #include <exception>
 #include <string>
+#include "Form.hpp"
+
+class Form;
 
 class Bureaucrat
 {
@@ -17,7 +20,7 @@ public:
 	int	getGrade() const;
 	void	increaseGrade();
 	void	decreaseGrade();
-	void	signForm();
+	void	signForm(Form &f);
 
 private:
 	const std::string	_name;

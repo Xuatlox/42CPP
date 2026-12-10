@@ -4,11 +4,14 @@
 #include <string>
 #include "Bureaucrat.hpp"
 
+class Bureaucrat;
+
 class Form
 {
 public:
 	Form();
 	Form(const Form &other);
+	Form(const std::string &name, int signGrade, int execGrade);
 	Form &operator=(const Form &other);
 	~Form();
 
