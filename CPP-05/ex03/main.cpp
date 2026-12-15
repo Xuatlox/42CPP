@@ -1,3 +1,4 @@
+#include <iostream>
 #include "ShrubberyCreationForm.hpp"
 #include "RobotomyRequestForm.hpp"
 #include "PresidentialPardonForm.hpp"
@@ -6,7 +7,11 @@
 int	main()
 {
 	Intern someRandomIntern;
-	AForm* rrf;
 
-	rrf = someRandomIntern.makeForm("robotomy request", "Bender");
+	const AForm	*rrf = someRandomIntern.makeForm("presidential pardon", "Bender");
+	if (rrf)
+	{
+		std::cout << *rrf << std::endl;
+		delete rrf;
+	}
 }
